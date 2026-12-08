@@ -26,9 +26,11 @@ To understand it, we must look beyond autobiographical identity and examine the 
 
 ## 2. What Is the Minimal Self?
 
-The minimal self refers to the basic, pre-reflective, first-person character of experience.
+The term minimal self is used in philosophy and cognitive science to describe the basic, pre-reflective, first-person character of experience.
 
-It is the immediate sense that experience is occurring from a particular perspective and has a quality of mineness.
+There is no single universally accepted definition. In an influential account, it concerns the immediate first-person character of experience: that experience is presented from a particular perspective and has a quality of mineness.
+
+Different research traditions emphasize somewhat different features, including first-person perspective, mineness, embodiment, ownership, and agency.
 
 The minimal self is not necessarily something we consciously think about.
 
@@ -70,7 +72,7 @@ A person may experience changes in autobiographical identity without necessarily
 
 Likewise, disturbances in basic self-experience cannot automatically be explained as problems with autobiographical memory.
 
-The relationship between minimal and narrative selfhood remains an important research question.
+The relationship between minimal and narrative selfhood remains an important research question (Gallagher, 2000; Cermolacce et al., 2007).
 
 ## 4. Pre-Reflective Self-Awareness
 
@@ -151,7 +153,7 @@ These include:
 
 The brain combines information about the body's position, movement, internal condition, and relationship with the environment.
 
-This integration contributes to bodily self-consciousness.
+This integration contributes to bodily self-consciousness (Blanke, 2012; Brunello et al., 2025).
 
 However, bodily self-consciousness is not a single process. Body ownership, self-location, first-person perspective, and agency can be distinguished experimentally and theoretically.
 
@@ -187,7 +189,7 @@ Because the visual and tactile information corresponds in time and space.
 
 The brain may integrate these signals into a revised estimate of bodily ownership.
 
-This experiment provides evidence that bodily ownership depends partly on multisensory integration.
+This experiment provides evidence that bodily ownership depends partly on multisensory integration (Blanke, 2012).
 
 But the illusion does not explain the entire experience of having a body.
 
@@ -253,7 +255,7 @@ This distinction is essential for understanding disturbances of self-experience.
 
 ## 12. What Is Agency?
 
-Agency is the experience of being the source or controller of one's actions and their consequences.
+Agency is the experience of being the source or controller of one's actions and their consequences (Haggard, 2017).
 
 When you decide to raise your arm and then raise it, you ordinarily experience the movement as something you did.
 
@@ -335,15 +337,13 @@ After the movement, actual sensory feedback becomes available.
 
 The predicted and actual consequences can then be compared.
 
-When they correspond, this may support the experience that the action was self-generated.
+When predicted and actual consequences correspond, this may support the experience that the action was self-generated.
 
-When they differ, the sense of agency may be weakened or modified.
+When they differ, the discrepancy may contribute to a change in the sense of agency. However, a mismatch does not automatically eliminate agency. The nervous system can use other information, including intentions, goals, contextual cues, and beliefs about the action's consequences.
 
-This is an influential framework because it connects motor control, prediction, sensory feedback, and self-attribution.
+The comparator model is influential because it connects motor control, prediction, sensory feedback, and self-attribution.
 
-However, it is not a complete theory of agency.
-
-Agency can also depend on intentions, goals, contextual information, beliefs, and the perceived consequences of actions.
+However, it is not a complete theory of agency. Research distinguishes prospective contributions, which arise before an action, from retrospective contributions, which involve evaluating the action and its outcome.
 
 ## 16. Sensory Attenuation
 
@@ -367,7 +367,7 @@ A person can show differences in sensory attenuation without necessarily having 
 
 Another experimental approach to agency is intentional binding.
 
-Intentional binding refers to the perceived temporal attraction between a voluntary action and its consequence.
+Intentional binding refers to the perceived temporal attraction between a voluntary action and its consequence (Moore & Obhi, 2012).
 
 For example, when a person voluntarily presses a button that produces a sound after a short delay, the perceived timing of the action and sound can shift toward each other.
 
@@ -377,7 +377,9 @@ It is useful because it allows researchers to investigate how voluntary action a
 
 But intentional binding is not a direct or definitive measurement of agency.
 
-Its results can be influenced by temporal perception, task design, expectations, and other factors.
+It is an indirect behavioral measure whose relationship to subjective agency is informative but not identical to an explicit judgment of control.
+
+Its results can be influenced by temporal perception, task design, expectations, and other factors. Researchers should therefore avoid treating an absent or reduced binding effect as a direct diagnosis of an agency disturbance.
 
 This limitation becomes particularly important when interpreting findings in psychiatric research.
 
@@ -426,7 +428,7 @@ A person may retain the ability to move while showing differences in detecting c
 
 Explicit judgments of authorship may also differ from implicit sensorimotor measures.
 
-Research in schizophrenia has begun to investigate these components separately.
+Research in schizophrenia has begun to investigate these components separately (Oi et al., 2024).
 
 This is a more precise approach than treating agency as a single cognitive ability.
 
@@ -449,6 +451,12 @@ However, schizophrenia should not be described as simply involving a loss of age
 Research has reported both reduced and increased self-agency attribution under different experimental conditions.
 
 The findings can depend on the task, the type of agency being measured, and the cues available to the participant.
+
+For example, Oi and colleagues (2024) compared reaching performance, detection of control, and explicit control judgments. Their final analysis included 25 participants with schizophrenia and 25 healthy controls. The schizophrenia group showed differences in reaching and control detection, while explicit control judgments were comparatively preserved.
+
+This study is important because it illustrates why agency should be investigated at multiple levels. However, the tasks were related and did not isolate completely independent processes. The findings should not be generalized to every person with schizophrenia.
+
+Other research has also reported differences in intentional binding in schizophrenia. Roth et al. (2023) found reduced intentional binding among participants with delusions of control, with the effect related to the severity of those experiences. Koreki et al. (2025) investigated relationships among sensory attenuation, interoceptive signals, and intentional binding. These findings are specific to the experimental tasks and samples studied; they do not establish a universal pattern across schizophrenia.
 
 This suggests that agency disturbances may involve different processes in different individuals.
 
@@ -475,7 +483,7 @@ Possible research approaches include:
 - Contextual inference
 - Predictive processing
 
-No single mechanism has been established as a complete explanation of passivity experiences.
+No single mechanism has been established as a complete explanation of passivity experiences (Cermolacce et al., 2007; Rossetti et al., 2026).
 
 ## 22. Thought Ownership and Motor Agency
 
@@ -518,17 +526,11 @@ These include contributions from:
 
 Different regions contribute to different aspects of movement, prediction, sensory integration, body representation, and action monitoring.
 
-For example, sensorimotor systems contribute to action production and prediction.
+For example, sensorimotor systems contribute to action production and prediction. Parietal systems participate in integrating information about actions and their consequences. The cerebellum contributes to prediction and error-related processing. The insula is often studied in relation to interoceptive processing and bodily awareness.
 
-Parietal systems participate in integrating information about actions and their consequences.
+A 2025 systematic review and meta-analysis of 56 neuroimaging studies found partly distinct and partly overlapping patterns of activation associated with manipulated body ownership and sense of agency. This supports the view that these dimensions are distinguishable but interact within broader neural systems.
 
-The cerebellum contributes to prediction and error correction.
-
-The insula is relevant to interoceptive processing and bodily awareness.
-
-These contributions are distributed and interactive.
-
-A neural activation pattern should not automatically be interpreted as the location of a subjective experience.
+These findings do not identify a single neural location for the self or agency. A neural activation pattern should not automatically be interpreted as the location of a subjective experience.
 
 ## 24. The Computational Perspective
 
@@ -776,15 +778,31 @@ The next stage is to understand not only how the self is organized, but also how
 
 ## Selected References
 
-- Gallagher, S. (2000). Philosophical conceptions of the self: implications for cognitive science.
-- Cermolacce, M., Naudin, J., & Parnas, J. (2007). The minimal self in psychopathology.
-- Blanke, O. (2012). Multisensory brain mechanisms of bodily self-consciousness.
-- The Senses of Agency and Ownership: A Review (2018).
-- Coupling Inner and Outer Body for Self-Consciousness (2019).
-- Self-Disorder in Schizophrenia: A Revised View (2024).
-- Sense of Agency in Schizophrenia: A Reconciliation of Conflicting Findings (2024).
-- Interoception, Network Physiology and the Emergence of Bodily Self-Awareness (2024).
-- A Systematic Review and Meta-analysis on the Neural Correlates of Bodily Self-Consciousness (2025).
+- Blanke, O. (2012). Multisensory brain mechanisms of bodily self-consciousness. *Nature Reviews Neuroscience, 13*, 556–571. https://doi.org/10.1038/nrn3292
+
+- Cermolacce, M., Naudin, J., & Parnas, J. (2007). The "minimal self" in psychopathology: Re-examining the self-disorders in the schizophrenia spectrum. *Consciousness and Cognition, 16*(3), 703–714. https://doi.org/10.1016/j.concog.2007.05.013
+
+- Gallagher, S. (2000). Philosophical conceptions of the self: Implications for cognitive science. *Trends in Cognitive Sciences, 4*(1), 14–21. https://doi.org/10.1016/S1364-6613(99)01417-5
+
+- Haggard, P. (2017). Sense of agency in the human brain. *Nature Reviews Neuroscience, 18*, 196–207. https://doi.org/10.1038/nrn.2017.14
+
+- Moore, J. W., & Obhi, S. S. (2012). Intentional binding and the sense of agency: A review. *Consciousness and Cognition, 21*(1), 546–561. https://doi.org/10.1016/j.concog.2011.12.002
+
+- Oi, H., Wen, W., Chang, A. Y.-C., Uchida, H., & Maeda, T. (2024). Hierarchical analysis of the sense of agency in schizophrenia: Motor control, control detection, and self-attribution. *Schizophrenia, 10*, 79. https://doi.org/10.1038/s41537-024-00512-x
+
+- Rossetti, I., Repossi, M., Florio, V., Demartini, B., Conca, A., Gambini, O., & Maravita, A. (2022). Sense of body ownership and body agency in schizophrenia. *Scientific Reports, 12*, 19369. https://doi.org/10.1038/s41598-022-23988-y
+
+- Rossetti, I., Musco, M. A., Sacheli, L. M., Capuzzi, E., Clerici, M., Caldiroli, A., Demartini, B., Broglia, G., Nisticò, V., Florio, V., Conca, A., Maravita, A., Paulesu, E., & Zapparoli, L. (2026). Dissecting sense of agency in schizophrenia: A predictive coding perspective. *Schizophrenia Bulletin, 52*(1). Published online June 6, 2025. https://doi.org/10.1093/schbul/sbaf054
+
+- Brunello, N., Diana, L., Sritharan, J., Glisic, M., Nef, T., Verma, R. K., & Zito, G. A. (2025). A systematic review and meta-analysis on the neural correlates of bodily self-consciousness. *Neuroscience & Biobehavioral Reviews, 179*, 106420. https://doi.org/10.1016/j.neubiorev.2025.106420
+
+
+
+
+
+- Roth, M. J., Lindner, A., Hesse, K., Wildgruber, D., Wong, H. Y., & Buehner, M. J. (2023). Impaired perception of temporal contiguity between action and effect is associated with disorders of agency in schizophrenia. *Proceedings of the National Academy of Sciences, 120*(21), e2214327120. https://doi.org/10.1073/pnas.2214327120
+
+- Koreki, A., Terasawa, Y., Oi, H., Mouri, T., Takenaka, A., Koizumi, T., Onaya, M., Yogarajah, M., Critchley, H., & Nuruki, A. (2025). Reduced sensory attenuation is related to aberrant interoceptive influences on intentional binding in schizophrenia. *PCN Reports, 4*(2), e70106. https://doi.org/10.1002/pcn5.70106
 
 **Final research statement:**
 
