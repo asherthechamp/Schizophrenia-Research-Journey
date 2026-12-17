@@ -491,40 +491,32 @@ Central transition:
 
 # PART III — HALLUCINATIONS, VOICES, AND DELUSIONAL MEANING
 
-## Articles 16–21
+## Articles 17–21
 
 We now have the conceptual tools to investigate psychotic experiences more deeply.
 
 ---
 
-## Article 16 — What Is a Hallucination?
+## Article 17 — What Are Hallucinations—and Why Do People Hear Voices?
 
 Key question:
 
-> What does it mean to perceive something without an appropriate external stimulus?
+> What does it mean to perceive something without an appropriate external stimulus, and why can internally generated experiences sometimes be experienced as voices?
 
 Themes:
 
-- Perception
+- Perception and the construction of perceptual experience
 - Hallucinations across sensory modalities
-- Auditory hallucinations
+- Auditory hallucinations and auditory verbal hallucinations
 - The distinction between hallucination and imagination
-
----
-
-## Article 17 — Why Do People Hear Voices?
-
-Themes:
-
-- Inner speech
-- Auditory verbal hallucinations
-- Self-monitoring
-- Source monitoring
-- Predictive models
+- Inner speech and the generation of verbal thoughts
+- Self-monitoring and source monitoring
+- Corollary discharge and predictive processing
+- Different scientific explanations of voice-hearing
 
 Scientific principle:
 
-> No single theory explains all voice-hearing experiences.
+> No single theory explains all hallucinations or all voice-hearing experiences.
 
 ---
 
